@@ -1,11 +1,202 @@
-/* Add your CSS to this file */
+/* Global styles */
 body {
     margin: 0;
-    font-size: 16px;
+    font-size: 18px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    line-height: 1.6;
 }
 
 .container {
     margin: 0 auto;
     max-width: 960px;
     width: 100%;
+    padding: 0 20px;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+header a {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header a:hover {
+    color: #5A67D8;
+}
+
+/* HERO OVERVIEW */
+.overview-hero {
+    background: #E2E8F0;
+    padding: 60px 0;
+}
+
+.overview-hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.overview-hero-image img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* LEARN ABOUT */
+.learn-about h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #48BB78;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    border: 1px solid #E2E8F0;
+    border-radius: 5px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+    background: white;
+    padding: 15px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.card h3 {
+    color: #48BB78;
+    font-size: 21px;
+    margin-top: 15px;
+}
+
+/* COVID TESTING */
+.testing {
+    background: #4A5568;
+    color: white;
+    padding: 50px 0;
+}
+
+.testing .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.testing .btn {
+    background: #48BB78;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+}
+
+/* RECENT STORIES */
+.stories h2 {
+    color: #5A67D8;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.stories article {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.stories article img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.stories h3 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.stories a {
+    color: #5A67D8;
+    text-decoration: none;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #48BB78;
+    color: white;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.newsletter input {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 250px;
+}
+
+.newsletter button {
+    background: #5A67D8;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.message {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #4A5568;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
 }
